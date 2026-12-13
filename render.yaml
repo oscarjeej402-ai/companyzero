@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: company-zero-lab
+    runtime: node
+    rootDir: .
+    buildCommand: npm install
+    startCommand: npm start

@@ -1,0 +1,4 @@
+node_modules/
+company-zero.sqlite*
+.env
+.DS_Store

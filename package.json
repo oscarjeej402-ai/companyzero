@@ -1,0 +1,10 @@
+{
+  "name": "company-zero-lab",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Isolated intentionally vulnerable company-site assessment lab",
+  "main": "server.js",
+  "scripts": {"start": "node server.js", "dev": "node --watch server.js"},
+  "engines": {"node": ">=20"},
+  "dependencies": {"better-sqlite3": "^11.8.1", "express": "^4.21.2", "jsonwebtoken": "^9.0.2"}
+}
